@@ -1,2 +1,4 @@
-Welcome to the Batch-File-Security wiki!
-### ## # h
+# Updates
+1. UI-Working on it...
+2. Encrypted Storage-To be started
+3. Password input-Working on it...
